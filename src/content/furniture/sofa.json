@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "sofa",
+  "art": "furniture/sofa",
+  "mount": "floor",
+  "depth": 50,
+  "surfaces": [
+    {
+      "id": "seat",
+      "kind": "line",
+      "x1": -112,
+      "x2": 112,
+      "y": -90
+    },
+    {
+      "id": "back",
+      "kind": "line",
+      "x1": -110,
+      "x2": 110,
+      "y": -178
+    }
+  ]
+}

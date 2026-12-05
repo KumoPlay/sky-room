@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "low-shelf",
+  "art": "furniture/low-shelf",
+  "mount": "floor",
+  "depth": 40,
+  "surfaces": [
+    { "id": "top", "kind": "line", "x1": -116, "x2": 116, "y": -212 },
+    { "id": "middle", "kind": "line", "x1": -100, "x2": 100, "y": -112, "slots": [-66, 0, 66], "headroom": 84 },
+    { "id": "bottom", "kind": "line", "x1": -100, "x2": 100, "y": -16, "headroom": 82 }
+  ]
+}

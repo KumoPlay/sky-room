@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "id": "peg-rail",
+  "art": "furniture/peg-rail",
+  "mount": "wall",
+  "surfaces": [{ "id": "pegs", "kind": "hooks", "points": [[-70, -28], [0, -28], [70, -28]] }]
+}

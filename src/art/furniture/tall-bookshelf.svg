@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-68 -382 136 382">
+<rect x="-60" y="-12" width="16" height="12" rx="3" fill="#4EA3EA" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="44" y="-12" width="16" height="12" rx="3" fill="#4EA3EA" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-66" y="-380" width="132" height="370" rx="9" fill="#A9D3F7" stroke="#3D3566" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-58 -373H58" stroke="#DDEEFC" stroke-width="4" stroke-linecap="round"/>
+<rect x="-56" y="-370" width="112" height="82" rx="4" fill="#FDE3EC" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M-54 -368H54V-357Q0 -362 -54 -357Z" fill="#3D3566" opacity=".12"/><rect x="-56" y="-278" width="112" height="82" rx="4" fill="#FDE3EC" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M-54 -276H54V-265Q0 -270 -54 -265Z" fill="#3D3566" opacity=".12"/><rect x="-56" y="-186" width="112" height="82" rx="4" fill="#FDE3EC" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M-54 -184H54V-173Q0 -178 -54 -173Z" fill="#3D3566" opacity=".12"/>
+<rect x="-56" y="-94" width="54" height="78" rx="5" fill="#DDEEFC" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="2" y="-94" width="54" height="78" rx="5" fill="#DDEEFC" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#FFDF85" stroke="#3D3566" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="-10" cy="-55" r="4.5"/><circle cx="10" cy="-55" r="4.5"/></g>
+<path d="M-29 -48.7C-38.8 -55.7 -35.3 -63.4 -29 -58.1C-22.7 -63.4 -19.2 -55.7 -29 -48.7Z" fill="#F9A8C8" opacity=".8"/><path d="M29.0 -64.0L31.4 -58.3L37.6 -57.8L32.9 -53.7L34.3 -47.7L29.0 -51.0L23.7 -47.7L25.1 -53.7L20.4 -57.8L26.6 -58.3Z" fill="#FFDF85" opacity=".8"/>
+</svg>

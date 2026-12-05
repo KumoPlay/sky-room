@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 -208 280 208">
+<rect x="-128" y="-196" width="256" height="190" rx="6" fill="#FFE8D9" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-128 -196Q-128 -208 -116 -208H116Q128 -208 128 -196" fill="none" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-140 -200V-4H-126V-188Q-133 -200 -140 -200Z" fill="#F2C894" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140 -200V-4H126V-188Q133 -200 140 -200Z" fill="#F2C894" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-136" y="-116" width="272" height="12" rx="4" fill="#F2C894" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-136" y="-16" width="272" height="14" rx="4" fill="#F2C894" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-124 -104H124V-96Q0 -100 -124 -96Z" fill="#3D3566" opacity=".1"/>
+<g fill="#F07BA8" opacity=".5"><circle cx="-60" cy="-160" r="5"/><circle cx="0" cy="-170" r="5"/><circle cx="60" cy="-160" r="5"/><circle cx="-30" cy="-60" r="5"/><circle cx="30" cy="-60" r="5"/></g>
+</svg>

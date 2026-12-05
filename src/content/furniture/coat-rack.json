@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "coat-rack",
+  "art": "furniture/coat-rack",
+  "mount": "floor",
+  "depth": 30,
+  "surfaces": [
+    {
+      "id": "hooks",
+      "kind": "hooks",
+      "points": [
+        [
+          -30,
+          -252
+        ],
+        [
+          30,
+          -252
+        ],
+        [
+          0,
+          -232
+        ]
+      ]
+    }
+  ]
+}

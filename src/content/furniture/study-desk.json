@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "id": "study-desk",
+  "art": "furniture/study-desk",
+  "mount": "floor",
+  "depth": 40,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -94,
+      "x2": 94,
+      "y": -152
+    },
+    {
+      "id": "inside",
+      "kind": "line",
+      "x1": -80,
+      "x2": 80,
+      "y": -92,
+      "in": "drawer"
+    }
+  ],
+  "containers": [
+    {
+      "id": "drawer",
+      "openArt": "furniture/study-desk-open",
+      "frontArt": "furniture/study-desk-front",
+      "hit": [
+        -96,
+        -140,
+        192,
+        58
+      ]
+    }
+  ]
+}

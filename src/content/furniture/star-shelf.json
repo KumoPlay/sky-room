@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "star-shelf",
+  "art": "furniture/star-shelf",
+  "mount": "wall",
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -84,
+      "x2": 84,
+      "y": -42
+    }
+  ]
+}

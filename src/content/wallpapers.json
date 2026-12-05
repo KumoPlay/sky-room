@@ -1,0 +1,30 @@
+[
+  {
+    "id": "raindrops",
+    "art": "wallpapers/raindrops"
+  },
+  {
+    "id": "gingham",
+    "art": "wallpapers/gingham"
+  },
+  {
+    "id": "doodles",
+    "art": "wallpapers/doodles"
+  },
+  {
+    "id": "starry",
+    "art": "wallpapers/starry"
+  },
+  {
+    "id": "map-dots",
+    "art": "wallpapers/map-dots"
+  },
+  {
+    "id": "cream-stripes",
+    "art": "wallpapers/cream-stripes"
+  },
+  {
+    "id": "petal-dots",
+    "art": "wallpapers/petal-dots"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "shell": "my-room",
+  "wallpaper": "cream-stripes",
+  "floor": "light-boards",
+  "starter": {
+    "furniture": ["small-bed", "low-shelf", "peg-rail"],
+    "items": [
+      { "id": "potted-plant", "art": "items/my-room/potted-plant", "mount": "stand", "material": "ceramic", "ok": [] },
+      { "id": "table-lamp", "art": "items/my-room/table-lamp", "mount": "stand", "material": "ceramic", "ok": [] },
+      { "id": "heart-cushion", "art": "items/my-room/heart-cushion", "mount": "stand", "material": "fabric", "ok": [] },
+      { "id": "photo-frame", "art": "items/my-room/photo-frame", "mount": ["stand", "hang"], "material": "wood", "ok": [] },
+      { "id": "star-garland", "art": "items/my-room/star-garland", "mount": "hang", "material": "paper", "ok": [] },
+      { "id": "round-rug", "art": "items/my-room/round-rug", "mount": "lie", "material": "fabric", "ok": [] },
+      { "id": "book-pile", "art": "items/my-room/book-pile", "mount": "stand", "material": "paper", "ok": [] },
+      { "id": "mug", "art": "items/my-room/mug", "mount": "stand", "material": "ceramic", "ok": [] }
+    ],
+    "wallpapers": ["cream-stripes", "petal-dots"],
+    "floors": ["light-boards", "honey-boards"]
+  },
+  "start": {
+    "furniture": [
+      { "piece": "low-shelf", "x": 340, "y": 1036, "flip": false },
+      { "piece": "small-bed", "x": 760, "y": 1042, "flip": false }
+    ],
+    "things": [
+      { "ref": "my-room/potted-plant", "surface": "#1.top", "x": 280, "y": 824, "flip": false },
+      { "ref": "my-room/table-lamp", "surface": "#1.top", "x": 390, "y": 824, "flip": false },
+      { "ref": "my-room/book-pile", "surface": "#1.middle", "x": 274, "y": 924, "flip": false },
+      { "ref": "my-room/heart-cushion", "surface": "#2.top", "x": 820, "y": 942, "flip": false },
+      { "ref": "my-room/round-rug", "surface": "floor", "x": 520, "y": 1072, "flip": false }
+    ]
+  },
+  "kumo": [
+    { "id": "kumo-plush", "art": "items/kumo/kumo-plush", "mount": "stand", "material": "fabric", "ok": [] },
+    { "id": "kumo-mug", "art": "items/kumo/kumo-mug", "mount": "stand", "material": "ceramic", "ok": [] },
+    { "id": "kumo-cushion", "art": "items/kumo/kumo-cushion", "mount": "stand", "material": "fabric", "ok": [] },
+    { "id": "kumo-lamp", "art": "items/kumo/kumo-lamp", "mount": "stand", "material": "glass", "ok": [] },
+    { "id": "kumo-poster", "art": "items/kumo/kumo-poster", "mount": "hang", "material": "paper", "ok": [] }
+  ]
+}

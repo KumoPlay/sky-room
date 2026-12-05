@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "window-seat",
+  "art": "furniture/window-seat",
+  "mount": "floor",
+  "depth": 40,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -86,
+      "x2": 86,
+      "y": -112
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "low-table",
+  "art": "furniture/low-table",
+  "mount": "floor",
+  "depth": 40,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -72,
+      "x2": 72,
+      "y": -64
+    }
+  ]
+}

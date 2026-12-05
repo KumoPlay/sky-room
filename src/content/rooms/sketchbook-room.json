@@ -1,0 +1,412 @@
+{
+  "format": 1,
+  "id": "sketchbook-room",
+  "order": 3,
+  "name": "Sketchbook Room",
+  "shell": "teen-room",
+  "wallpaper": "doodles",
+  "floor": "mint-boards",
+  "resident": {
+    "id": "rin",
+    "name": "Rin"
+  },
+  "furniture": [
+    {
+      "id": "pegboard",
+      "piece": "pegboard",
+      "x": 329,
+      "y": 700
+    },
+    {
+      "id": "bed",
+      "piece": "day-bed",
+      "x": 329,
+      "y": 1042
+    },
+    {
+      "id": "easel",
+      "piece": "easel",
+      "x": 527,
+      "y": 1030
+    },
+    {
+      "id": "desk",
+      "piece": "study-desk",
+      "x": 690,
+      "y": 1038
+    },
+    {
+      "id": "shelf",
+      "piece": "tall-bookshelf",
+      "x": 855,
+      "y": 1036
+    }
+  ],
+  "items": [
+    {
+      "id": "desk-lamp",
+      "art": "items/sketchbook-room/desk-lamp",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "desk",
+        "shelf.top"
+      ]
+    },
+    {
+      "id": "pencil-cup",
+      "art": "items/sketchbook-room/pencil-cup",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "desk",
+        "shelf",
+        "sill"
+      ]
+    },
+    {
+      "id": "sketchbooks",
+      "art": "items/sketchbook-room/sketchbooks",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "desk",
+        "shelf",
+        "bed"
+      ]
+    },
+    {
+      "id": "watercolour-tin",
+      "art": "items/sketchbook-room/watercolour-tin",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "desk",
+        "shelf"
+      ]
+    },
+    {
+      "id": "sticker-sheets",
+      "art": "items/sketchbook-room/sticker-sheets",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "desk",
+        "shelf",
+        "bed"
+      ]
+    },
+    {
+      "id": "washi-tape",
+      "art": "items/sketchbook-room/washi-tape",
+      "mount": [
+        "stand",
+        "hang"
+      ],
+      "material": "paper",
+      "ok": [
+        "desk",
+        "pegboard",
+        "shelf"
+      ]
+    },
+    {
+      "id": "scissors",
+      "art": "items/sketchbook-room/scissors",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "metal",
+      "ok": [
+        "pegboard",
+        "desk"
+      ]
+    },
+    {
+      "id": "canvas",
+      "art": "items/sketchbook-room/canvas",
+      "mount": [
+        "stand",
+        "hang"
+      ],
+      "material": "wood",
+      "ok": [
+        "easel"
+      ]
+    },
+    {
+      "id": "palette",
+      "art": "items/sketchbook-room/palette",
+      "mount": "stand",
+      "material": "wood",
+      "ok": [
+        "desk",
+        "shelf"
+      ]
+    },
+    {
+      "id": "brush-jar",
+      "art": "items/sketchbook-room/brush-jar",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "desk",
+        "sill",
+        "shelf"
+      ]
+    },
+    {
+      "id": "ruler",
+      "art": "items/sketchbook-room/ruler",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "pegboard",
+        "desk"
+      ]
+    },
+    {
+      "id": "sunset-painting",
+      "art": "items/sketchbook-room/sunset-painting",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "cat-painting",
+      "art": "items/sketchbook-room/cat-painting",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "cat-plush",
+      "art": "items/sketchbook-room/cat-plush",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "bed",
+        "shelf",
+        "floor"
+      ]
+    },
+    {
+      "id": "floor-cushion",
+      "art": "items/sketchbook-room/floor-cushion",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "floor",
+        "bed"
+      ]
+    },
+    {
+      "id": "string-lights",
+      "art": "items/sketchbook-room/string-lights",
+      "mount": "hang",
+      "material": "glass",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "photo-string",
+      "art": "items/sketchbook-room/photo-string",
+      "mount": "hang",
+      "material": "paper",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "best-friend-drawing",
+      "art": "items/sketchbook-room/best-friend-drawing",
+      "mount": [
+        "stand",
+        "hang"
+      ],
+      "material": "paper",
+      "ok": [
+        "desk",
+        "shelf",
+        "wall",
+        "pegboard",
+        "sill"
+      ]
+    },
+    {
+      "id": "friendship-bracelet",
+      "art": "items/sketchbook-room/friendship-bracelet",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "desk",
+        "shelf"
+      ]
+    },
+    {
+      "id": "sneakers",
+      "art": "items/sketchbook-room/sneakers",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "floor"
+      ]
+    },
+    {
+      "id": "backpack",
+      "art": "items/sketchbook-room/backpack",
+      "mount": [
+        "stand",
+        "hang"
+      ],
+      "material": "fabric",
+      "ok": [
+        "floor",
+        "pegboard",
+        "bed"
+      ]
+    },
+    {
+      "id": "headphones",
+      "art": "items/sketchbook-room/headphones",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "metal",
+      "ok": [
+        "pegboard",
+        "desk",
+        "bed",
+        "shelf"
+      ]
+    },
+    {
+      "id": "art-books",
+      "art": "items/sketchbook-room/art-books",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "shelf",
+        "desk"
+      ]
+    },
+    {
+      "id": "clay-cat",
+      "art": "items/sketchbook-room/clay-cat",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "shelf",
+        "sill",
+        "desk"
+      ]
+    },
+    {
+      "id": "cactus-mug",
+      "art": "items/sketchbook-room/cactus-mug",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "sill",
+        "desk",
+        "shelf"
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "id": "desk-things",
+      "look": "wide",
+      "sticker": "sketch-pencil",
+      "items": [
+        "desk-lamp",
+        "pencil-cup",
+        "sketchbooks",
+        "watercolour-tin",
+        "sticker-sheets",
+        "washi-tape",
+        "scissors"
+      ]
+    },
+    {
+      "id": "art-things",
+      "look": "tall",
+      "sticker": "sketch-brush",
+      "items": [
+        "canvas",
+        "palette",
+        "brush-jar",
+        "ruler",
+        "sunset-painting",
+        "cat-painting"
+      ]
+    },
+    {
+      "id": "cozy-things",
+      "look": "wide",
+      "sticker": "sketch-heart",
+      "items": [
+        "cat-plush",
+        "floor-cushion",
+        "string-lights",
+        "photo-string",
+        "best-friend-drawing",
+        "friendship-bracelet"
+      ]
+    },
+    {
+      "id": "everyday-things",
+      "look": "tall",
+      "sticker": "sketch-shoe",
+      "kumo": true,
+      "items": [
+        "sneakers",
+        "backpack",
+        "headphones",
+        "art-books",
+        "clay-cat",
+        "cactus-mug"
+      ]
+    }
+  ],
+  "unlocks": {
+    "items": [
+      "cat-plush",
+      "string-lights",
+      "sunset-painting",
+      "floor-cushion"
+    ],
+    "furniture": [
+      "easel"
+    ],
+    "wallpapers": [
+      "doodles"
+    ],
+    "floors": []
+  },
+  "arrival": {
+    "beat": "paint",
+    "pose": "stand",
+    "spot": [
+      604,
+      1086
+    ],
+    "favorite": "canvas"
+  }
+}

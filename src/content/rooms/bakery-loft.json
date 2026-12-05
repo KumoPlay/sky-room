@@ -1,0 +1,334 @@
+{
+  "format": 1,
+  "id": "bakery-loft",
+  "order": 2,
+  "name": "Bakery Loft",
+  "shell": "loft-kitchen",
+  "wallpaper": "gingham",
+  "floor": "checker-tiles",
+  "resident": {
+    "id": "hana",
+    "name": "Hana"
+  },
+  "furniture": [
+    {
+      "id": "counter",
+      "piece": "counter-cabinet",
+      "x": 245,
+      "y": 1040
+    },
+    {
+      "id": "shelf",
+      "piece": "wall-shelf",
+      "x": 245,
+      "y": 690
+    },
+    {
+      "id": "table",
+      "piece": "round-table",
+      "x": 560,
+      "y": 1068
+    },
+    {
+      "id": "oven",
+      "piece": "little-oven",
+      "x": 728,
+      "y": 1036
+    },
+    {
+      "id": "rail",
+      "piece": "hook-rail",
+      "x": 736,
+      "y": 652
+    }
+  ],
+  "items": [
+    {
+      "id": "flour-tin",
+      "art": "items/bakery-loft/flour-tin",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "counter",
+        "shelf"
+      ]
+    },
+    {
+      "id": "sugar-tin",
+      "art": "items/bakery-loft/sugar-tin",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "counter",
+        "shelf"
+      ]
+    },
+    {
+      "id": "mixing-bowl",
+      "art": "items/bakery-loft/mixing-bowl",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "counter",
+        "shelf",
+        "table"
+      ]
+    },
+    {
+      "id": "rolling-pin",
+      "art": "items/bakery-loft/rolling-pin",
+      "mount": "stand",
+      "material": "wood",
+      "ok": [
+        "counter",
+        "table"
+      ]
+    },
+    {
+      "id": "whisk",
+      "art": "items/bakery-loft/whisk",
+      "mount": "hang",
+      "material": "metal",
+      "ok": [
+        "rail",
+        "wall"
+      ]
+    },
+    {
+      "id": "measuring-cups",
+      "art": "items/bakery-loft/measuring-cups",
+      "mount": "hang",
+      "material": "metal",
+      "ok": [
+        "rail",
+        "wall"
+      ]
+    },
+    {
+      "id": "cookie-cutter-tin",
+      "art": "items/bakery-loft/cookie-cutter-tin",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "counter",
+        "shelf"
+      ]
+    },
+    {
+      "id": "kitchen-scale",
+      "art": "items/bakery-loft/kitchen-scale",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "counter",
+        "shelf",
+        "table"
+      ]
+    },
+    {
+      "id": "teapot",
+      "art": "items/bakery-loft/teapot",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "table",
+        "counter",
+        "shelf",
+        "oven"
+      ]
+    },
+    {
+      "id": "teacup",
+      "art": "items/bakery-loft/teacup",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "table",
+        "shelf",
+        "counter",
+        "sill"
+      ]
+    },
+    {
+      "id": "cake-stand",
+      "art": "items/bakery-loft/cake-stand",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "table",
+        "counter"
+      ]
+    },
+    {
+      "id": "spoon-crock",
+      "art": "items/bakery-loft/spoon-crock",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "counter",
+        "oven",
+        "table"
+      ]
+    },
+    {
+      "id": "basil-pot",
+      "art": "items/bakery-loft/basil-pot",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "sill",
+        "counter",
+        "table",
+        "shelf"
+      ]
+    },
+    {
+      "id": "sourdough-jar",
+      "art": "items/bakery-loft/sourdough-jar",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "counter",
+        "shelf",
+        "sill"
+      ]
+    },
+    {
+      "id": "bread-basket",
+      "art": "items/bakery-loft/bread-basket",
+      "mount": "stand",
+      "material": "wood",
+      "ok": [
+        "table",
+        "counter",
+        "floor"
+      ]
+    },
+    {
+      "id": "apron",
+      "art": "items/bakery-loft/apron",
+      "mount": "hang",
+      "material": "fabric",
+      "ok": [
+        "rail",
+        "wall"
+      ]
+    },
+    {
+      "id": "oven-mitt",
+      "art": "items/bakery-loft/oven-mitt",
+      "mount": "hang",
+      "material": "fabric",
+      "ok": [
+        "rail",
+        "wall"
+      ]
+    },
+    {
+      "id": "dish-towel",
+      "art": "items/bakery-loft/dish-towel",
+      "mount": "hang",
+      "material": "fabric",
+      "ok": [
+        "rail",
+        "wall"
+      ]
+    },
+    {
+      "id": "grandma-photo",
+      "art": "items/bakery-loft/grandma-photo",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "wall",
+        "shelf",
+        "sill",
+        "counter"
+      ]
+    },
+    {
+      "id": "recipe-card-jar",
+      "art": "items/bakery-loft/recipe-card-jar",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "counter",
+        "shelf",
+        "table",
+        "sill",
+        "oven"
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "id": "baking",
+      "look": "wide",
+      "sticker": "bakery-whisk",
+      "items": [
+        "flour-tin",
+        "sugar-tin",
+        "mixing-bowl",
+        "rolling-pin",
+        "whisk",
+        "measuring-cups",
+        "cookie-cutter-tin",
+        "kitchen-scale"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "look": "tall",
+      "sticker": "bakery-teapot",
+      "items": [
+        "teapot",
+        "teacup",
+        "cake-stand",
+        "spoon-crock",
+        "basil-pot",
+        "sourdough-jar"
+      ]
+    },
+    {
+      "id": "keepsakes",
+      "look": "wide",
+      "sticker": "bakery-heart",
+      "kumo": true,
+      "items": [
+        "bread-basket",
+        "apron",
+        "oven-mitt",
+        "dish-towel",
+        "grandma-photo",
+        "recipe-card-jar"
+      ]
+    }
+  ],
+  "unlocks": {
+    "items": [
+      "recipe-card-jar",
+      "cake-stand",
+      "basil-pot",
+      "teapot"
+    ],
+    "furniture": [
+      "round-table"
+    ],
+    "wallpapers": [],
+    "floors": [
+      "checker-tiles"
+    ]
+  },
+  "arrival": {
+    "beat": "bake",
+    "pose": "stand",
+    "spot": [
+      360,
+      1100
+    ],
+    "favorite": "recipe-card-jar"
+  }
+}

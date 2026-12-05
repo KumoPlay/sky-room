@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "rocking-chair",
+  "art": "furniture/rocking-chair",
+  "mount": "floor",
+  "depth": 44,
+  "surfaces": [
+    {
+      "id": "seat",
+      "kind": "line",
+      "x1": -48,
+      "x2": 48,
+      "y": -92
+    }
+  ]
+}

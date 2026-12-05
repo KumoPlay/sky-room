@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 130">
+<rect x="5" y="8" width="100" height="120" rx="3" fill="#FFFFFF" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="14" width="88" height="108" rx="2" fill="#7083D6"/>
+<circle cx="55" cy="68" r="40" fill="none" stroke="#9FB0EE" stroke-width="2"/>
+<path d="M28 40L44 32L60 44L76 36M36 70L52 84L70 76L84 96M26 100L48 108" fill="none" stroke="#D6DEFA" stroke-width="1.6"/>
+<g fill="#FFFFFF"><circle cx="28" cy="40" r="2.4"/><circle cx="44" cy="32" r="2.4"/><circle cx="60" cy="44" r="2.4"/><circle cx="76" cy="36" r="2.4"/><circle cx="36" cy="70" r="2.4"/><circle cx="52" cy="84" r="2.4"/><circle cx="70" cy="76" r="2.4"/><circle cx="84" cy="96" r="2.4"/><circle cx="26" cy="100" r="2.4"/><circle cx="48" cy="108" r="2.4"/></g>
+<path d="M86 18A6 6 0 1 0 86 30A3.3 6 0 1 1 86 18Z" fill="#FFF4CC"/>
+<path d="M20 18Q21.12 20.88 24 22Q21.12 23.12 20 26Q18.88 23.12 16 22Q18.88 20.88 20 18ZM90 108Q91.12 110.88 94 112Q91.12 113.12 90 116Q88.88 113.12 86 112Q88.88 110.88 90 108Z" fill="#FFDF85"/>
+<rect x="45" y="1" width="20" height="12" rx="3" fill="#EDBE6A" stroke="#3D3566" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

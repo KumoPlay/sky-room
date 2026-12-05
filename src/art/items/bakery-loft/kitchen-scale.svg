@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 57">
+<path d="M10 8H62Q60 14 52 15H20Q12 14 10 8Z" fill="#D9D4EE" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="14" width="8" height="8" fill="#ABA3CF" stroke="#3D3566" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M8 56L12 26Q14 20 20 20H52Q58 20 60 26L64 56Z" fill="#9ADBC0" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="36" cy="38" r="15" fill="#FFF8EE" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24.7 30.5L22.1 32.0" stroke="#3D3566" stroke-width="1.6"/><path d="M23.0 24.0L20.0 24.0" stroke="#3D3566" stroke-width="1.6"/><path d="M24.7 17.5L22.1 16.0" stroke="#3D3566" stroke-width="1.6"/><path d="M29.5 12.7L28.0 10.1" stroke="#3D3566" stroke-width="1.6"/><path d="M36.0 11.0L36.0 8.0" stroke="#3D3566" stroke-width="1.6"/><path d="M42.5 12.7L44.0 10.1" stroke="#3D3566" stroke-width="1.6"/><path d="M47.3 17.5L49.9 16.0" stroke="#3D3566" stroke-width="1.6"/><path d="M49.0 24.0L52.0 24.0" stroke="#3D3566" stroke-width="1.6"/><path d="M47.3 30.5L49.9 32.0" stroke="#3D3566" stroke-width="1.6"/>
+<path d="M36 38L44 32" stroke="#F07BA8" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="36" cy="38" r="2.5" fill="#3D3566"/>
+</svg>

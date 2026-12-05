@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "id": "counter-cabinet",
+  "art": "furniture/counter-cabinet",
+  "mount": "floor",
+  "depth": 46,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -158,
+      "x2": 158,
+      "y": -198
+    },
+    {
+      "id": "inside-top",
+      "kind": "line",
+      "x1": -140,
+      "x2": 140,
+      "y": -98,
+      "headroom": 66,
+      "in": "doors"
+    },
+    {
+      "id": "inside-bottom",
+      "kind": "line",
+      "x1": -140,
+      "x2": 140,
+      "y": -22,
+      "headroom": 62,
+      "in": "doors"
+    }
+  ],
+  "containers": [
+    {
+      "id": "doors",
+      "openArt": "furniture/counter-cabinet-open",
+      "hit": [
+        -160,
+        -180,
+        320,
+        170
+      ]
+    }
+  ]
+}

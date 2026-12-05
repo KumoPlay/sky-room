@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "id": "tower-bookshelf",
+  "art": "furniture/tower-bookshelf",
+  "mount": "floor",
+  "depth": 40,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -66,
+      "x2": 66,
+      "y": -320
+    },
+    {
+      "id": "upper",
+      "kind": "line",
+      "x1": -58,
+      "x2": 58,
+      "y": -224,
+      "headroom": 80
+    },
+    {
+      "id": "middle",
+      "kind": "line",
+      "x1": -58,
+      "x2": 58,
+      "y": -120,
+      "headroom": 90
+    },
+    {
+      "id": "bottom",
+      "kind": "line",
+      "x1": -58,
+      "x2": 58,
+      "y": -18,
+      "headroom": 88
+    }
+  ]
+}

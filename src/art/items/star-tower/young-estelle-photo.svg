@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 86">
+<path d="M27.0 9L35.0 2L43.0 9" fill="none" stroke="#3D3566" stroke-width="2"/>
+<circle cx="35.0" cy="2.5" r="2.2" fill="#EDBE6A"/>
+<rect x="3" y="8" width="64" height="77" rx="5" fill="#F2C894" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="16" width="48" height="61" rx="2" fill="#F4E6C8" stroke="#3D3566" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M11 52H59V73H11Z" fill="#E3D3B6"/><circle cx="26" cy="38" r="5" fill="#B88A5E"/><path d="M21 36q5-8 11 0" fill="#6B4A3A"/><path d="M20 58L26 44L32 58Z" fill="#9F88E6"/><path d="M23 58V64M29 58V64" stroke="#8C6E5A" stroke-width="2"/><path d="M40 64L46 50L52 64M46 50V64" fill="none" stroke="#C9963F" stroke-width="2"/><rect x="38" y="42" width="18" height="6" rx="2" fill="#EDBE6A" transform="rotate(-25 47 45)"/><path d="M50 22Q51.12 24.88 54 26Q51.12 27.12 50 30Q48.88 27.12 46 26Q48.88 24.88 50 22ZM18 21Q18.84 23.16 21 24Q18.84 24.84 18 27Q17.16 24.84 15 24Q17.16 23.16 18 21Z" fill="#FFFFFF"/>
+</svg>

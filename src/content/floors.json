@@ -1,0 +1,26 @@
+[
+  {
+    "id": "honey-boards",
+    "art": "floors/honey-boards"
+  },
+  {
+    "id": "checker-tiles",
+    "art": "floors/checker-tiles"
+  },
+  {
+    "id": "mint-boards",
+    "art": "floors/mint-boards"
+  },
+  {
+    "id": "plum-carpet",
+    "art": "floors/plum-carpet"
+  },
+  {
+    "id": "warm-planks",
+    "art": "floors/warm-planks"
+  },
+  {
+    "id": "light-boards",
+    "art": "floors/light-boards"
+  }
+]

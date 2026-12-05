@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "round-side-table",
+  "art": "furniture/round-side-table",
+  "mount": "floor",
+  "depth": 30,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -40,
+      "x2": 40,
+      "y": -114
+    }
+  ]
+}

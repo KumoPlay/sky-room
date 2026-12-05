@@ -1,0 +1,564 @@
+{
+  "format": 1,
+  "id": "long-way-home",
+  "order": 5,
+  "name": "Long-Way-Home Room",
+  "shell": "living-room",
+  "wallpaper": "map-dots",
+  "floor": "warm-planks",
+  "resident": {
+    "id": "june",
+    "name": "June"
+  },
+  "furniture": [
+    {
+      "id": "rack",
+      "piece": "coat-rack",
+      "x": 236,
+      "y": 1036
+    },
+    {
+      "id": "bookcase",
+      "piece": "big-bookcase",
+      "x": 370,
+      "y": 1038
+    },
+    {
+      "id": "sofa",
+      "piece": "sofa",
+      "x": 610,
+      "y": 1046
+    },
+    {
+      "id": "sideboard",
+      "piece": "sideboard",
+      "x": 840,
+      "y": 1040
+    },
+    {
+      "id": "shelf",
+      "piece": "floating-shelf",
+      "x": 845,
+      "y": 750
+    },
+    {
+      "id": "table",
+      "piece": "low-table",
+      "x": 300,
+      "y": 1102
+    }
+  ],
+  "items": [
+    {
+      "id": "suitcase",
+      "art": "items/long-way-home/suitcase",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "floor",
+        "bookcase"
+      ]
+    },
+    {
+      "id": "backpack",
+      "art": "items/long-way-home/backpack",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "fabric",
+      "ok": [
+        "rack",
+        "floor",
+        "sofa"
+      ]
+    },
+    {
+      "id": "hiking-boots",
+      "art": "items/long-way-home/hiking-boots",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "floor"
+      ]
+    },
+    {
+      "id": "sun-hat",
+      "art": "items/long-way-home/sun-hat",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "fabric",
+      "ok": [
+        "rack",
+        "wall",
+        "sofa",
+        "sideboard",
+        "bookcase"
+      ]
+    },
+    {
+      "id": "scarf",
+      "art": "items/long-way-home/scarf",
+      "mount": "hang",
+      "material": "fabric",
+      "ok": [
+        "rack",
+        "wall"
+      ]
+    },
+    {
+      "id": "compass",
+      "art": "items/long-way-home/compass",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "sideboard",
+        "bookcase",
+        "table",
+        "shelf",
+        "sill"
+      ]
+    },
+    {
+      "id": "camera",
+      "art": "items/long-way-home/camera",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "bookcase",
+        "sideboard",
+        "table",
+        "shelf"
+      ]
+    },
+    {
+      "id": "snow-globe",
+      "art": "items/long-way-home/snow-globe",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "bookcase",
+        "shelf",
+        "sideboard",
+        "sill",
+        "table"
+      ]
+    },
+    {
+      "id": "ship-in-bottle",
+      "art": "items/long-way-home/ship-in-bottle",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "bookcase",
+        "shelf",
+        "sideboard",
+        "sill"
+      ]
+    },
+    {
+      "id": "glass-float",
+      "art": "items/long-way-home/glass-float",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "bookcase",
+        "shelf",
+        "sill",
+        "sideboard"
+      ]
+    },
+    {
+      "id": "carved-whale",
+      "art": "items/long-way-home/carved-whale",
+      "mount": "stand",
+      "material": "wood",
+      "ok": [
+        "bookcase",
+        "shelf",
+        "sideboard",
+        "sill"
+      ]
+    },
+    {
+      "id": "seashell",
+      "art": "items/long-way-home/seashell",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "bookcase",
+        "shelf",
+        "sill",
+        "sideboard",
+        "table"
+      ]
+    },
+    {
+      "id": "brass-bell",
+      "art": "items/long-way-home/brass-bell",
+      "mount": [
+        "stand",
+        "hang"
+      ],
+      "material": "metal",
+      "ok": [
+        "bookcase",
+        "shelf",
+        "sideboard",
+        "wall",
+        "rack"
+      ]
+    },
+    {
+      "id": "woven-basket",
+      "art": "items/long-way-home/woven-basket",
+      "mount": "stand",
+      "material": "wood",
+      "ok": [
+        "floor",
+        "bookcase",
+        "sideboard"
+      ]
+    },
+    {
+      "id": "island-map",
+      "art": "items/long-way-home/island-map",
+      "mount": "hang",
+      "material": "paper",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "mountain-photo",
+      "art": "items/long-way-home/mountain-photo",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "wall",
+        "bookcase",
+        "shelf",
+        "sideboard"
+      ]
+    },
+    {
+      "id": "sea-photo",
+      "art": "items/long-way-home/sea-photo",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "wall",
+        "bookcase",
+        "shelf",
+        "sideboard"
+      ]
+    },
+    {
+      "id": "desert-photo",
+      "art": "items/long-way-home/desert-photo",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "wall",
+        "bookcase",
+        "shelf",
+        "sideboard"
+      ]
+    },
+    {
+      "id": "wall-clock",
+      "art": "items/long-way-home/wall-clock",
+      "mount": "hang",
+      "material": "wood",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "pennants",
+      "art": "items/long-way-home/pennants",
+      "mount": "hang",
+      "material": "fabric",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "paper-lantern",
+      "art": "items/long-way-home/paper-lantern",
+      "mount": "hang",
+      "material": "paper",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "kite",
+      "art": "items/long-way-home/kite",
+      "mount": "hang",
+      "material": "paper",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "woven-rug",
+      "art": "items/long-way-home/woven-rug",
+      "mount": "lie",
+      "material": "fabric",
+      "ok": [
+        "floor"
+      ]
+    },
+    {
+      "id": "throw-blanket",
+      "art": "items/long-way-home/throw-blanket",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "sofa",
+        "bookcase",
+        "sideboard"
+      ]
+    },
+    {
+      "id": "cushion",
+      "art": "items/long-way-home/cushion",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "sofa",
+        "floor"
+      ]
+    },
+    {
+      "id": "book-stack",
+      "art": "items/long-way-home/book-stack",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "bookcase",
+        "table",
+        "sideboard",
+        "shelf"
+      ]
+    },
+    {
+      "id": "travel-journal",
+      "art": "items/long-way-home/travel-journal",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "table",
+        "sideboard",
+        "bookcase",
+        "shelf"
+      ]
+    },
+    {
+      "id": "postcards",
+      "art": "items/long-way-home/postcards",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "sideboard",
+        "table",
+        "bookcase",
+        "shelf"
+      ]
+    },
+    {
+      "id": "ukulele",
+      "art": "items/long-way-home/ukulele",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "wall",
+        "floor",
+        "sofa"
+      ]
+    },
+    {
+      "id": "tea-tins",
+      "art": "items/long-way-home/tea-tins",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "sideboard",
+        "bookcase",
+        "shelf",
+        "table"
+      ]
+    },
+    {
+      "id": "clay-teapot",
+      "art": "items/long-way-home/clay-teapot",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "table",
+        "sideboard",
+        "bookcase",
+        "shelf"
+      ]
+    },
+    {
+      "id": "travel-mug",
+      "art": "items/long-way-home/travel-mug",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "table",
+        "sideboard",
+        "bookcase",
+        "shelf"
+      ]
+    },
+    {
+      "id": "tiny-cactus",
+      "art": "items/long-way-home/tiny-cactus",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "sill",
+        "shelf",
+        "bookcase",
+        "sideboard",
+        "table"
+      ]
+    },
+    {
+      "id": "floor-plant",
+      "art": "items/long-way-home/floor-plant",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "floor"
+      ]
+    },
+    {
+      "id": "seedling",
+      "art": "items/long-way-home/seedling",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "sill",
+        "table",
+        "sideboard",
+        "shelf"
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "id": "travel",
+      "look": "tall",
+      "sticker": "home-suitcase",
+      "items": [
+        "suitcase",
+        "backpack",
+        "hiking-boots",
+        "sun-hat",
+        "scarf",
+        "compass",
+        "camera"
+      ]
+    },
+    {
+      "id": "souvenirs",
+      "look": "wide",
+      "sticker": "home-globe",
+      "items": [
+        "snow-globe",
+        "ship-in-bottle",
+        "glass-float",
+        "carved-whale",
+        "seashell",
+        "brass-bell",
+        "woven-basket"
+      ]
+    },
+    {
+      "id": "walls",
+      "look": "wide",
+      "sticker": "home-frame",
+      "items": [
+        "island-map",
+        "mountain-photo",
+        "sea-photo",
+        "desert-photo",
+        "wall-clock",
+        "pennants",
+        "paper-lantern",
+        "kite"
+      ]
+    },
+    {
+      "id": "cozy",
+      "look": "wide",
+      "sticker": "home-cushion",
+      "kumo": true,
+      "items": [
+        "woven-rug",
+        "throw-blanket",
+        "cushion",
+        "book-stack",
+        "travel-journal",
+        "postcards",
+        "ukulele"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "look": "tall",
+      "sticker": "home-plant",
+      "items": [
+        "tea-tins",
+        "clay-teapot",
+        "travel-mug",
+        "tiny-cactus",
+        "floor-plant",
+        "seedling"
+      ]
+    }
+  ],
+  "unlocks": {
+    "items": [
+      "snow-globe",
+      "paper-lantern",
+      "ukulele",
+      "floor-plant",
+      "seedling"
+    ],
+    "furniture": [
+      "sofa"
+    ],
+    "wallpapers": [
+      "map-dots"
+    ],
+    "floors": []
+  },
+  "arrival": {
+    "beat": "bloom",
+    "pose": "sit",
+    "spot": [
+      580,
+      956
+    ],
+    "favorite": "seedling"
+  }
+}

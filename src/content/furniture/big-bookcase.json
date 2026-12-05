@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "id": "big-bookcase",
+  "art": "furniture/big-bookcase",
+  "mount": "floor",
+  "depth": 40,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -88,
+      "x2": 88,
+      "y": -446
+    },
+    {
+      "id": "shelf-1",
+      "kind": "line",
+      "x1": -78,
+      "x2": 78,
+      "y": -340,
+      "headroom": 86
+    },
+    {
+      "id": "shelf-2",
+      "kind": "line",
+      "x1": -78,
+      "x2": 78,
+      "y": -240,
+      "slots": [
+        -52,
+        0,
+        52
+      ],
+      "headroom": 86
+    },
+    {
+      "id": "shelf-3",
+      "kind": "line",
+      "x1": -78,
+      "x2": 78,
+      "y": -140,
+      "headroom": 86
+    },
+    {
+      "id": "bottom",
+      "kind": "line",
+      "x1": -78,
+      "x2": 78,
+      "y": -24,
+      "headroom": 102
+    }
+  ]
+}

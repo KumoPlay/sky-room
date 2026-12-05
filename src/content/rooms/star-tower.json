@@ -1,0 +1,514 @@
+{
+  "format": 1,
+  "id": "star-tower",
+  "order": 4,
+  "name": "Star Tower",
+  "shell": "round-tower",
+  "wallpaper": "starry",
+  "floor": "plum-carpet",
+  "resident": {
+    "id": "estelle",
+    "name": "Nana Estelle"
+  },
+  "furniture": [
+    {
+      "id": "bookshelf",
+      "piece": "tower-bookshelf",
+      "x": 315,
+      "y": 1040
+    },
+    {
+      "id": "rail",
+      "piece": "peg-rail",
+      "x": 296,
+      "y": 610
+    },
+    {
+      "id": "dresser",
+      "piece": "dresser",
+      "x": 450,
+      "y": 1040
+    },
+    {
+      "id": "seat",
+      "piece": "window-seat",
+      "x": 600,
+      "y": 1046
+    },
+    {
+      "id": "table",
+      "piece": "round-side-table",
+      "x": 736,
+      "y": 1042
+    },
+    {
+      "id": "chair",
+      "piece": "rocking-chair",
+      "x": 846,
+      "y": 1064
+    },
+    {
+      "id": "starshelf",
+      "piece": "star-shelf",
+      "x": 818,
+      "y": 560
+    }
+  ],
+  "items": [
+    {
+      "id": "teapot",
+      "art": "items/star-tower/teapot",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf",
+        "seat"
+      ]
+    },
+    {
+      "id": "teacup",
+      "art": "items/star-tower/teacup",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf",
+        "seat"
+      ]
+    },
+    {
+      "id": "teacup-2",
+      "art": "items/star-tower/teacup",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf",
+        "seat"
+      ]
+    },
+    {
+      "id": "star-cookie-jar",
+      "art": "items/star-tower/star-cookie-jar",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf"
+      ]
+    },
+    {
+      "id": "candle-holder",
+      "art": "items/star-tower/candle-holder",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf",
+        "sill"
+      ]
+    },
+    {
+      "id": "moon-lamp",
+      "art": "items/star-tower/moon-lamp",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf",
+        "sill"
+      ]
+    },
+    {
+      "id": "fern-pot",
+      "art": "items/star-tower/fern-pot",
+      "mount": "stand",
+      "material": "ceramic",
+      "ok": [
+        "floor",
+        "sill",
+        "bookshelf",
+        "seat",
+        "dresser",
+        "starshelf"
+      ]
+    },
+    {
+      "id": "star-chart",
+      "art": "items/star-tower/star-chart",
+      "mount": "hang",
+      "material": "paper",
+      "ok": [
+        "wall"
+      ]
+    },
+    {
+      "id": "astronomy-books",
+      "art": "items/star-tower/astronomy-books",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf"
+      ]
+    },
+    {
+      "id": "star-atlas",
+      "art": "items/star-tower/star-atlas",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "bookshelf",
+        "table",
+        "seat",
+        "dresser"
+      ]
+    },
+    {
+      "id": "sketch-notebook",
+      "art": "items/star-tower/sketch-notebook",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "seat"
+      ]
+    },
+    {
+      "id": "letters",
+      "art": "items/star-tower/letters",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "dresser",
+        "bookshelf",
+        "table"
+      ]
+    },
+    {
+      "id": "young-estelle-photo",
+      "art": "items/star-tower/young-estelle-photo",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "wall",
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf"
+      ]
+    },
+    {
+      "id": "grandkids-photo",
+      "art": "items/star-tower/grandkids-photo",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "wood",
+      "ok": [
+        "wall",
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf"
+      ]
+    },
+    {
+      "id": "pressed-flower-frame",
+      "art": "items/star-tower/pressed-flower-frame",
+      "mount": [
+        "hang",
+        "stand"
+      ],
+      "material": "glass",
+      "ok": [
+        "wall",
+        "bookshelf",
+        "dresser",
+        "starshelf"
+      ]
+    },
+    {
+      "id": "telescope",
+      "art": "items/star-tower/telescope",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "floor",
+        "seat",
+        "sill"
+      ]
+    },
+    {
+      "id": "constellation-mobile",
+      "art": "items/star-tower/constellation-mobile",
+      "mount": "hang",
+      "material": "metal",
+      "ok": [
+        "wall",
+        "rail"
+      ]
+    },
+    {
+      "id": "star-finder",
+      "art": "items/star-tower/star-finder",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf",
+        "seat"
+      ]
+    },
+    {
+      "id": "planet-globe",
+      "art": "items/star-tower/planet-globe",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf",
+        "seat"
+      ]
+    },
+    {
+      "id": "star-lantern",
+      "art": "items/star-tower/star-lantern",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "floor",
+        "sill",
+        "seat",
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf"
+      ]
+    },
+    {
+      "id": "magnifying-glass",
+      "art": "items/star-tower/magnifying-glass",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "seat"
+      ]
+    },
+    {
+      "id": "reading-glasses",
+      "art": "items/star-tower/reading-glasses",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "seat",
+        "starshelf"
+      ]
+    },
+    {
+      "id": "knitting-basket",
+      "art": "items/star-tower/knitting-basket",
+      "mount": "stand",
+      "material": "wood",
+      "ok": [
+        "floor",
+        "chair",
+        "seat"
+      ]
+    },
+    {
+      "id": "starry-scarf",
+      "art": "items/star-tower/starry-scarf",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "chair",
+        "seat",
+        "table",
+        "dresser",
+        "bookshelf"
+      ]
+    },
+    {
+      "id": "star-quilt",
+      "art": "items/star-tower/star-quilt",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "seat",
+        "chair",
+        "dresser",
+        "bookshelf"
+      ]
+    },
+    {
+      "id": "moon-cushion",
+      "art": "items/star-tower/moon-cushion",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "chair",
+        "seat"
+      ]
+    },
+    {
+      "id": "slippers",
+      "art": "items/star-tower/slippers",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "floor"
+      ]
+    },
+    {
+      "id": "shawl",
+      "art": "items/star-tower/shawl",
+      "mount": "hang",
+      "material": "fabric",
+      "ok": [
+        "rail",
+        "wall"
+      ]
+    },
+    {
+      "id": "comet-music-box",
+      "art": "items/star-tower/comet-music-box",
+      "mount": "stand",
+      "material": "wood",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf"
+      ]
+    },
+    {
+      "id": "old-radio",
+      "art": "items/star-tower/old-radio",
+      "mount": "stand",
+      "material": "wood",
+      "ok": [
+        "table",
+        "dresser",
+        "bookshelf",
+        "starshelf"
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "id": "tea-things",
+      "look": "wide",
+      "sticker": "star-teapot",
+      "items": [
+        "teapot",
+        "teacup",
+        "teacup-2",
+        "star-cookie-jar",
+        "candle-holder",
+        "moon-lamp",
+        "fern-pot"
+      ]
+    },
+    {
+      "id": "keepsakes",
+      "look": "tall",
+      "sticker": "star-book",
+      "items": [
+        "star-chart",
+        "astronomy-books",
+        "star-atlas",
+        "sketch-notebook",
+        "letters",
+        "young-estelle-photo",
+        "grandkids-photo",
+        "pressed-flower-frame"
+      ]
+    },
+    {
+      "id": "sky-things",
+      "look": "tall",
+      "sticker": "star-star",
+      "kumo": true,
+      "items": [
+        "telescope",
+        "constellation-mobile",
+        "star-finder",
+        "planet-globe",
+        "star-lantern",
+        "magnifying-glass",
+        "reading-glasses"
+      ]
+    },
+    {
+      "id": "cozy-things",
+      "look": "wide",
+      "sticker": "star-yarn",
+      "items": [
+        "knitting-basket",
+        "starry-scarf",
+        "star-quilt",
+        "moon-cushion",
+        "slippers",
+        "shawl",
+        "comet-music-box",
+        "old-radio"
+      ]
+    }
+  ],
+  "unlocks": {
+    "items": [
+      "moon-lamp",
+      "telescope",
+      "star-quilt",
+      "constellation-mobile"
+    ],
+    "furniture": [
+      "rocking-chair"
+    ],
+    "wallpapers": [
+      "starry"
+    ],
+    "floors": []
+  },
+  "arrival": {
+    "beat": "night",
+    "pose": "sit",
+    "spot": [
+      846,
+      972
+    ],
+    "favorite": "telescope"
+  }
+}

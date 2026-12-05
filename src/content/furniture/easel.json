@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "easel",
+  "art": "furniture/easel",
+  "mount": "floor",
+  "depth": 30,
+  "surfaces": [
+    {
+      "id": "ledge",
+      "kind": "line",
+      "x1": -56,
+      "x2": 56,
+      "y": -134
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "little-oven",
+  "art": "furniture/little-oven",
+  "mount": "floor",
+  "depth": 40,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -70,
+      "x2": 70,
+      "y": -176
+    }
+  ]
+}

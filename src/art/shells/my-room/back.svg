@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+<path d="M70 994V330H930V994ZM560 680V525.0a115.0 115.0 0 0 1 230 0V680Z" fill="var(--wallpaper, #FFF6EA)" fill-rule="evenodd"/>
+<path d="M40 1112V316L70 330V994Z" fill="var(--wallpaper, #FFF6EA)"/>
+<path d="M960 1112V316L930 330V994Z" fill="var(--wallpaper, #FFF6EA)"/>
+<path d="M40 1112V316L70 330V994Z M960 1112V316L930 330V994Z" fill="#3D3566" opacity=".1"/>
+<path d="M40 316H960L930 330H70Z" fill="#E4DAF7" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 330H930V352H70Z" fill="#3D3566" opacity=".06"/>
+<path d="M70 994L930 994L960 1112H40Z" fill="var(--flooring, #F6DDB8)"/>
+<path d="M70 994L930 994L934 1008H66Z" fill="#3D3566" opacity=".08"/>
+<rect x="70" y="972" width="860" height="22" fill="#FFF8EE" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 994V790a58 58 0 0 1 116 0V994Z" fill="#FFF8EE" stroke="#3D3566" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102 994V794a46 46 0 0 1 92 0V994Z" fill="#9ADBC0" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="114" y="910" width="68" height="66" rx="8" fill="#DDF5EA" opacity=".7"/>
+<circle cx="148" cy="820" r="14" fill="#DDEEFC" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="180" cy="900" r="6" fill="#FFDF85" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560 680V525.0a115.0 115.0 0 0 1 230 0V680Z" fill="#FFFFFF" opacity=".14"/>
+<path d="M671.0 410V680M560 560H790" stroke="#FFF8EE" stroke-width="9"/>
+<path d="M671.0 410V680M560 560H790" stroke="#3D3566" stroke-width="2" opacity=".35"/>
+<path d="M548 680V525.0a127.0 127.0 0 0 1 254 0V680" fill="none" stroke="#FFF8EE" stroke-width="16"/>
+<path d="M560 680V525.0a115.0 115.0 0 0 1 230 0V680Z" fill="none" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M540 680V525.0a135.0 135.0 0 0 1 270 0V680" fill="none" stroke="#3D3566" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="534" y="680" width="282" height="16" rx="5" fill="#FFF8EE" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530 404Q550 530 526 660" fill="none" stroke="#F9A8C8" stroke-width="10" stroke-linecap="round"/>
+<path d="M820 404Q800 530 824 660" fill="none" stroke="#F9A8C8" stroke-width="10" stroke-linecap="round"/>
+</svg>

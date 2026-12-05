@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "day-bed",
+  "art": "furniture/day-bed",
+  "mount": "floor",
+  "depth": 45,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -100,
+      "x2": 100,
+      "y": -84
+    }
+  ]
+}

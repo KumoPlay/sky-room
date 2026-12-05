@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 73">
+<path d="M9 22H47Q52 22 52 28V66Q52 72 46 72H10Q4 72 4 66V28Q4 22 9 22Z" fill="#E3F1FC"/>
+
+<g transform="rotate(-8 28 50)"><rect x="11" y="34" width="34" height="28" rx="3" fill="#FFF8EE" stroke="#3D3566" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 47.6C15.6 43.6 18.4 38.8 22 42.0C25.6 38.8 28.4 43.6 22 47.6Z" fill="#F07BA8"/></g>
+<g transform="rotate(6 28 50)"><rect x="12" y="38" width="32" height="26" rx="3" fill="#FFF4CC" stroke="#3D3566" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 56h10l-2-7h-6Z" fill="#F9A8C8" stroke="#3D3566" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="35" cy="47" r="2.5" fill="#F07BA8"/></g>
+<g transform="rotate(10 28 30)"><rect x="15" y="2" width="28" height="34" rx="3" fill="#FFFFFF" stroke="#3D3566" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M29 17.5C21.0 12.5 24.5 6.5 29 10.5C33.5 6.5 37.0 12.5 29 17.5Z" fill="#F07BA8"/><path d="M21 24h16l-3-6h-10Z" fill="#F9A8C8" stroke="#3D3566" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+
+<path d="M9 22H47Q52 22 52 28V66Q52 72 46 72H10Q4 72 4 66V28Q4 22 9 22Z" fill="#E3F1FC" opacity=".22"/>
+<path d="M9 22H47Q52 22 52 28V66Q52 72 46 72H10Q4 72 4 66V28Q4 22 9 22Z" fill="none" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M45 30V48" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity=".9"/>
+<rect x="11" y="14" width="34" height="10" rx="3" fill="#E3F1FC" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 22Q28 27 44 22" fill="none" stroke="#F07BA8" stroke-width="4"/>
+<path d="M26 24l-7 5 1-8ZM30 24l7 5-1-8Z" fill="#F07BA8" stroke="#3D3566" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(28 50 10)"><rect x="30" y="4" width="34" height="12" rx="4" fill="#DDA66B" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+</svg>

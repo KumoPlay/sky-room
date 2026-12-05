@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-122 -214 244 214">
+<rect x="-112" y="-12" width="18" height="12" rx="3" fill="#DDA66B" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="94" y="-12" width="18" height="12" rx="3" fill="#DDA66B" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-120" y="-212" width="240" height="202" rx="9" fill="#F2C894" stroke="#3D3566" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-106" y="-198" width="212" height="86" rx="5" fill="#E6DAF8" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-106" y="-98" width="212" height="82" rx="5" fill="#E6DAF8" stroke="#3D3566" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-104 -196H104V-182Q0 -188 -104 -182ZM-104 -96H104V-82Q0 -88 -104 -82Z" fill="#3D3566" opacity=".13"/>
+<path d="M-104 -196V-114L-94 -122V-188ZM104 -196V-114L94 -122V-188ZM-104 -96V-18L-94 -26V-88ZM104 -96V-18L94 -26V-88Z" fill="#3D3566" opacity=".08"/>
+<g fill="#F9A8C8" opacity=".55"><circle cx="-60" cy="-160" r="5"/><circle cx="0" cy="-145" r="5"/><circle cx="60" cy="-160" r="5"/><circle cx="-30" cy="-60" r="5"/><circle cx="30" cy="-45" r="5"/></g>
+<path d="M-112 -108H112M-112 -12H112" stroke="#FBE3BF" stroke-width="3" stroke-linecap="round"/>
+<path d="M-112 -205H112" stroke="#FBE3BF" stroke-width="4" stroke-linecap="round"/>
+</svg>

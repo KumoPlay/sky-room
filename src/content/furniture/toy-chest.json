@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "toy-chest",
+  "art": "furniture/toy-chest",
+  "mount": "floor",
+  "depth": 40,
+  "surfaces": [{ "id": "inside", "kind": "line", "x1": -70, "x2": 70, "y": -40, "in": "lid" }],
+  "containers": [
+    { "id": "lid", "openArt": "furniture/toy-chest-open", "frontArt": "furniture/toy-chest-front", "hit": [-90, -134, 180, 134] }
+  ]
+}

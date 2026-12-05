@@ -1,0 +1,1898 @@
+/*
+ * Sky Room styles. Colours come from the KumoPlay logo kit (logo/README.txt),
+ * the same tokens as the other KumoPlay games. Much of this keeps the browser
+ * out of the way while dragging: no scrolling, bouncing, zooming, selecting,
+ * long-press menus or picture dragging (see also platform/input.ts).
+ */
+:root {
+  --lavender: #9f88e6;
+  --lilac: #c8b8f0;
+  --petal: #fde3ec;
+  --candy: #f07ba8;
+  --sky: #4ea3ea;
+  --violet: #7c63d6;
+  --plum: #3d3566;
+  --night: #2a2546;
+  --cream: #fff8ee;
+
+  --surface: #ffffff;
+  --soft: #f1edfb;
+  --muted: #645c81;
+  --gold: #ffd66b;
+  --danger: #b4235a;
+  --line: 2.5px;
+  --sky-gradient: linear-gradient(180deg, #cfe6fb 0%, #e3dcf9 60%, #fde3ec 100%);
+  --safe-top: env(safe-area-inset-top);
+  --safe-right: env(safe-area-inset-right);
+  --safe-bottom: env(safe-area-inset-bottom);
+  --safe-left: env(safe-area-inset-left);
+  --button: 46px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-user-drag: none;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+body {
+  position: fixed;
+  inset: 0;
+  background: #dcebfb;
+  color: var(--plum);
+  font-family: 'Nunito Variable', ui-rounded, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.35;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+#app {
+  position: absolute;
+  inset: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 3px solid var(--violet);
+  outline-offset: 2px;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  pointer-events: none;
+}
+
+/* ---------- The sky ---------- */
+
+.app {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--sky-gradient);
+}
+
+.sky {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.drift {
+  position: absolute;
+  left: 0;
+  width: 150px;
+  height: 46px;
+  border-radius: 999px;
+  background: #ffffff;
+  opacity: 0.6;
+  animation: drift linear infinite;
+}
+
+.drift::before,
+.drift::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: inherit;
+}
+
+.drift::before {
+  width: 60px;
+  height: 60px;
+  left: 22px;
+  top: -30px;
+}
+
+.drift::after {
+  width: 74px;
+  height: 74px;
+  left: 62px;
+  top: -42px;
+}
+
+.drift-1 {
+  top: 14%;
+  animation-duration: 95s;
+  animation-delay: -30s;
+}
+
+.drift-2 {
+  top: 46%;
+  scale: 0.7;
+  opacity: 0.45;
+  animation-duration: 130s;
+  animation-delay: -85s;
+}
+
+.drift-3 {
+  top: 80%;
+  scale: 1.2;
+  animation-duration: 110s;
+  animation-delay: -60s;
+}
+
+@keyframes drift {
+  from {
+    transform: translateX(-200px);
+  }
+  to {
+    transform: translateX(calc(100vw + 60px));
+  }
+}
+
+.loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+/* ---------- Buttons and cards ---------- */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 16px;
+  border: var(--line) solid var(--plum);
+  background: var(--surface);
+  box-shadow: 0 3px 0 var(--plum);
+  font-weight: 800;
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--plum);
+}
+
+.button-small {
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+.button-danger {
+  color: var(--danger);
+  border-color: var(--danger);
+  box-shadow: 0 3px 0 var(--danger);
+}
+
+.round-button {
+  display: grid;
+  place-items: center;
+  width: var(--button);
+  height: var(--button);
+  flex: none;
+  border-radius: 50%;
+  border: var(--line) solid var(--plum);
+  background: var(--surface);
+  box-shadow: 0 3px 0 var(--plum);
+}
+
+.round-button .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.round-button:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--plum);
+}
+
+.round-button:disabled {
+  opacity: 0.4;
+  box-shadow: none;
+}
+
+.round-big {
+  --button: 64px;
+}
+
+.round-big .icon {
+  width: 38px;
+  height: 38px;
+}
+
+.round-go {
+  background: var(--petal);
+}
+
+.card {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+  border-radius: 28px;
+  border: var(--line) solid var(--plum);
+  background: var(--cream);
+  box-shadow: 0 4px 0 var(--plum);
+}
+
+.notice {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(340px, calc(100% - 32px));
+  transform: translate(-50%, -50%);
+  text-align: center;
+  justify-items: center;
+}
+
+.toast {
+  position: absolute;
+  left: 50%;
+  bottom: calc(14px + var(--safe-bottom));
+  transform: translateX(-50%);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 10px 14px;
+  border-radius: 16px;
+  border: var(--line) solid var(--plum);
+  background: var(--cream);
+  font-size: 14px;
+}
+
+/* ---------- Town ---------- */
+
+.town {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  padding: calc(18px + var(--safe-top)) calc(16px + var(--safe-right)) calc(28px + var(--safe-bottom)) calc(16px + var(--safe-left));
+}
+
+.town-head {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.town-mark {
+  width: 72px;
+  height: 54px;
+}
+
+.islands {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.island {
+  width: min(78vw, 300px);
+}
+
+.island-left {
+  margin-right: min(12vw, 90px);
+}
+
+.island-right {
+  margin-left: min(12vw, 90px);
+}
+
+.island-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  border-radius: 24px;
+  animation: bob 6s ease-in-out infinite;
+}
+
+.island-right .island-button {
+  animation-delay: -3s;
+}
+
+.island-button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.island-button.is-locked {
+  filter: saturate(0.4);
+  opacity: 0.55;
+}
+
+.house-thumb {
+  display: block;
+  width: 100%;
+}
+
+.house-thumb svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.island-badges {
+  position: absolute;
+  right: 6%;
+  bottom: 12%;
+  display: flex;
+  gap: 4px;
+}
+
+.island-badges .icon {
+  width: 38px;
+  height: 38px;
+  padding: 4px;
+  border-radius: 50%;
+  border: var(--line) solid var(--plum);
+  background: var(--surface);
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -6px;
+  }
+}
+
+/* ---------- Playing a room ---------- */
+
+/* Portrait: buttons on top, the room in the middle, the box porch at the bottom. */
+.play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: calc(10px + var(--safe-top)) calc(12px + var(--safe-right)) 4px calc(12px + var(--safe-left));
+  z-index: 5;
+}
+
+.topbar-gap {
+  flex: 1;
+}
+
+.play-area {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  touch-action: none;
+}
+
+.stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.porch-slot {
+  position: relative;
+  z-index: 3;
+  flex: none;
+  padding: 0 calc(12px + var(--safe-right)) calc(10px + var(--safe-bottom)) calc(12px + var(--safe-left));
+}
+
+.porch-slot:has(.porch.is-empty) {
+  display: none;
+}
+
+.porch {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(10px, 4vw, 26px);
+  min-height: 92px;
+}
+
+/* Sideways phones, tablets and computers: buttons in a rail on the left, boxes in a column on the right. */
+@media (orientation: landscape) and (min-aspect-ratio: 5/4) {
+  .play {
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .topbar {
+    flex-direction: column;
+    padding: calc(12px + var(--safe-top)) 4px calc(12px + var(--safe-bottom)) calc(12px + var(--safe-left));
+  }
+
+  .play-area {
+    flex-direction: row;
+  }
+
+  .porch-slot {
+    display: flex;
+    align-items: center;
+    padding: calc(12px + var(--safe-top)) calc(14px + var(--safe-right)) calc(12px + var(--safe-bottom)) 6px;
+  }
+
+  .porch {
+    --slot: min(100px, calc((100vh - 60px) / var(--count, 2) * 1.05));
+    flex-direction: column;
+    align-items: center;
+    min-height: 0;
+    min-width: 96px;
+  }
+
+  /* Four or more boxes: two columns. */
+  .porch[data-count='4'],
+  .porch[data-count='5'],
+  .porch[data-count='6'] {
+    --slot: min(88px, calc((100vh - 60px) / 3 * 1.05));
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    align-items: end;
+    justify-items: center;
+    gap: 14px 12px;
+  }
+
+  .loose {
+    bottom: auto !important;
+    left: auto !important;
+    right: calc(100% + 6px);
+    top: 50%;
+    transform: translateY(-50%) !important;
+  }
+}
+
+/* The room (the camera scales this element; inside, 1 room unit = 1 CSS pixel). */
+.room {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+
+.shell-back,
+.shell-front {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  pointer-events: none;
+}
+
+.shell-front {
+  z-index: 2;
+}
+
+.things {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.furn,
+.item,
+.ghost {
+  position: absolute;
+  pointer-events: none;
+}
+
+.furn > svg,
+.pose > svg,
+.held .pose > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.furn.flip > svg {
+  transform: scaleX(-1);
+}
+
+.pose {
+  width: 100%;
+  height: 100%;
+}
+
+.pose > svg {
+  transition: transform 0.22s ease;
+}
+
+.pose.flip > svg {
+  transform: scaleX(-1);
+}
+
+.ghost {
+  opacity: 0.42;
+}
+
+.ghost .pose > svg {
+  transition: none;
+}
+
+/* A thing settling into place: a tiny squash and bounce (a soft swing for hanging things). */
+.pose.settle {
+  transform-origin: 50% 100%;
+  animation: settle 0.34s ease-out;
+}
+
+.pose.settle-hang {
+  transform-origin: 50% 0;
+  animation: swing 0.6s ease-out;
+}
+
+@keyframes settle {
+  0% {
+    transform: scale(1.07, 0.9);
+  }
+  45% {
+    transform: scale(0.96, 1.05);
+  }
+  75% {
+    transform: scale(1.02, 0.98);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes swing {
+  0% {
+    transform: rotate(5deg);
+  }
+  35% {
+    transform: rotate(-3deg);
+  }
+  70% {
+    transform: rotate(1.2deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+/* The soft glow on things that would rather be somewhere else. */
+.item.glow::before,
+.furn.glow::before {
+  content: '';
+  position: absolute;
+  inset: -22%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 220, 120, 0.85), rgba(255, 220, 120, 0.35) 60%, rgba(255, 220, 120, 0));
+  z-index: -1;
+  animation: glow 1.8s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+/* Hints: soft shimmering shapes over the spots a thing likes. */
+.fx {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.hint {
+  position: absolute;
+  animation: hint 1.4s ease-in-out infinite;
+}
+
+.hint-line {
+  border-radius: 999px;
+  background: rgba(255, 236, 160, 0.95);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.8), 0 0 22px 6px rgba(255, 214, 107, 0.9);
+}
+
+.hint-dot {
+  border-radius: 50%;
+  background: rgba(255, 236, 160, 0.95);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.8), 0 0 18px 6px rgba(255, 214, 107, 0.9);
+}
+
+.hint-area {
+  border-radius: 28px;
+  border: 7px dashed rgba(255, 255, 255, 0.95);
+  background: rgba(255, 236, 160, 0.28);
+}
+
+@keyframes hint {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.kumo-rest {
+  position: absolute;
+  z-index: 3;
+  animation: float 4s ease-in-out infinite;
+}
+
+.kumo-rest > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.kumo-rest.arrive {
+  animation: kumo-arrive 0.9s cubic-bezier(0.3, 1.5, 0.5, 1), float 4s ease-in-out 0.9s infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -10px;
+  }
+}
+
+@keyframes kumo-arrive {
+  from {
+    transform: scale(0) rotate(-200deg);
+  }
+  to {
+    transform: none;
+  }
+}
+
+.sparkle {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  background: radial-gradient(circle, #ffffff 0 18%, #ffe596 32%, rgba(255, 229, 150, 0) 68%);
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+  opacity: 0;
+  animation: sparkle 1.4s ease-out forwards;
+}
+
+@keyframes sparkle {
+  0% {
+    opacity: 0;
+    transform: scale(0.2) rotate(0deg);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1.2) rotate(40deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-40px) scale(0.6) rotate(90deg);
+  }
+}
+
+/* ---------- The box porch ---------- */
+
+.box {
+  position: relative;
+  flex: none;
+  cursor: pointer;
+}
+
+/* Boxes share the porch: the more boxes, the smaller each one (portrait). */
+.porch {
+  --slot: min(104px, calc((100vw - 24px - (var(--count, 2) - 1) * 10px) / var(--count, 2)));
+}
+
+.porch[data-count='4'],
+.porch[data-count='5'],
+.porch[data-count='6'] {
+  gap: 10px;
+}
+
+.box-wide {
+  width: var(--slot);
+}
+
+.box-tall {
+  width: calc(var(--slot) * 0.8);
+}
+
+.box:has(.loose:not([hidden])) {
+  z-index: 4;
+}
+
+.box > img,
+.peek-clip {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.box-back,
+.box-front,
+.peek-clip {
+  visibility: hidden;
+}
+
+.box.is-open .box-closed {
+  visibility: hidden;
+}
+
+.box.is-open .box-back,
+.box.is-open .box-front,
+.box.is-open .peek-clip {
+  visibility: visible;
+}
+
+.box-sticker {
+  left: 32% !important;
+  top: 50% !important;
+  width: 36% !important;
+  height: auto !important;
+  aspect-ratio: 1;
+  inset: auto;
+  padding: 3px;
+  border-radius: 50%;
+  border: 2px solid var(--plum);
+  background: var(--cream);
+}
+
+.box-tall .box-sticker {
+  top: 46% !important;
+}
+
+/* Kumo peeking over the rim: clipped at the box bottom, free to rise above it. */
+.peek-clip {
+  top: -70%;
+  height: 170%;
+  overflow: hidden;
+}
+
+.box-peek {
+  position: absolute;
+  left: 20%;
+  width: 60%;
+  bottom: 0;
+  height: 100%;
+  pointer-events: none;
+}
+
+.box-peek > img {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 1;
+  top: 72%;
+  transition: top 0.5s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+/* Only the part of Kumo above the rim can be tapped. */
+.box-peek.peeking > img {
+  top: 34%;
+  pointer-events: auto;
+  clip-path: inset(0 0 42% 0);
+}
+
+.box-peek.still > img {
+  transition: none;
+}
+
+.box-peek.found > img {
+  animation: kumo-out 0.7s ease-in forwards;
+}
+
+@keyframes kumo-out {
+  0% {
+    top: 34%;
+  }
+  40% {
+    top: 0%;
+    transform: rotate(-10deg);
+  }
+  100% {
+    top: -60%;
+    opacity: 0;
+    transform: rotate(20deg) scale(0.6);
+  }
+}
+
+.box.wiggle {
+  animation: wiggle 0.45s ease-in-out;
+}
+
+@keyframes wiggle {
+  0%,
+  100% {
+    rotate: 0deg;
+  }
+  25% {
+    rotate: -5deg;
+  }
+  50% {
+    rotate: 4deg;
+  }
+  75% {
+    rotate: -2deg;
+  }
+}
+
+.box.is-gone {
+  animation: fold 0.5s ease-in forwards;
+  pointer-events: none;
+}
+
+@keyframes fold {
+  0% {
+    transform: none;
+  }
+  35% {
+    transform: scale(1.08, 0.5);
+  }
+  100% {
+    transform: scale(0.2, 0) translateY(30px);
+    opacity: 0;
+  }
+}
+
+/* The thing just taken out, floating above its box until it is dragged into the room. */
+.loose {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  transform: translateX(-50%);
+  cursor: grab;
+  touch-action: none;
+}
+
+.loose .pose {
+  animation: float 3s ease-in-out infinite;
+}
+
+.loose.pop .pose {
+  animation: pop 0.38s cubic-bezier(0.3, 1.5, 0.5, 1), float 3s ease-in-out 0.38s infinite;
+}
+
+.loose.hop .pose {
+  animation: hop 0.4s ease-out, float 3s ease-in-out 0.4s infinite;
+}
+
+@keyframes pop {
+  from {
+    transform: translateY(40px) scale(0.3);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes hop {
+  0%,
+  100% {
+    transform: none;
+  }
+  40% {
+    transform: translateY(-14px) scale(1.05);
+  }
+}
+
+/* ---------- The thing under the finger ---------- */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+}
+
+.held {
+  position: fixed;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.held .pose {
+  position: relative;
+}
+
+.held-shadow {
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  bottom: -18px;
+  height: 12px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(61, 53, 102, 0.28), rgba(61, 53, 102, 0));
+}
+
+.held.flying .held-shadow {
+  opacity: 0;
+  transition: opacity 0.1s;
+}
+
+/* ---------- All unpacked ---------- */
+
+.finish {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px calc(16px + var(--safe-right)) calc(18px + var(--safe-bottom)) calc(16px + var(--safe-left));
+  background: linear-gradient(180deg, rgba(255, 248, 238, 0) 55%, rgba(255, 248, 238, 0.7));
+  animation: fade-in 0.4s ease-out;
+}
+
+.finish-card {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  width: min(320px, 100%);
+  padding: 18px 20px 20px;
+  border-radius: 28px;
+  border: var(--line) solid var(--plum);
+  background: var(--cream);
+  box-shadow: 0 4px 0 var(--plum);
+  animation: rise 0.5s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+.finish-badge {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: var(--line) solid var(--plum);
+  background: var(--petal);
+}
+
+.finish-badge .icon {
+  width: 46px;
+  height: 46px;
+}
+
+.finish-title {
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.finish-buttons {
+  display: flex;
+  gap: 18px;
+  margin-top: 4px;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+}
+
+/* ---------- Calm motion (the device's "reduce motion" setting) ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001s !important;
+  }
+
+  .drift,
+  .island-button,
+  .kumo-rest,
+  .loose .pose,
+  .item.glow::before,
+  .furn.glow::before,
+  .hint,
+  .heart-pop,
+  .loaf-pop,
+  .fav-glow,
+  .night-star,
+  .raindrop {
+    animation: none !important;
+  }
+
+  .paint-heart,
+  .petal {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+
+  .shooting-star {
+    display: none !important;
+  }
+}
+
+/* ---------- The resident and the arrival scene ---------- */
+
+.resident {
+  position: absolute;
+  pointer-events: none;
+}
+
+.resident-body,
+.resident-body > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.resident.face-left .resident-body {
+  transform: scaleX(-1);
+}
+
+.resident.walking .resident-body {
+  transform-origin: 50% 100%;
+  animation: walk-bob 0.36s ease-in-out infinite;
+}
+
+.resident.walking.face-left .resident-body {
+  animation-name: walk-bob-left;
+}
+
+@keyframes walk-bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(2deg);
+  }
+}
+
+@keyframes walk-bob-left {
+  0%,
+  100% {
+    transform: scaleX(-1) translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: scaleX(-1) translateY(-7px) rotate(2deg);
+  }
+}
+
+.resident.arrive-in {
+  animation: arrive-in 0.6s ease-out;
+}
+
+@keyframes arrive-in {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+.resident.hop-up .resident-body {
+  transform-origin: 50% 100%;
+  animation: hop-up 0.45s ease-out;
+}
+
+@keyframes hop-up {
+  0% {
+    transform: translateY(30px) scale(0.95, 1.05);
+  }
+  60% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+.resident.fade-in {
+  animation: fade-in 0.8s ease-out;
+}
+
+.door-glow {
+  position: absolute;
+  border-radius: 50% 50% 12% 12%;
+  background: radial-gradient(closest-side, rgba(255, 240, 190, 0.9), rgba(255, 240, 190, 0));
+  animation: fade-in 0.5s ease-out;
+}
+
+.heart-pop {
+  position: absolute;
+  background: center / contain no-repeat
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 40'%3E%3Cpath d='M22 37C8 27 3 20 3 12a9.5 9.5 0 0 1 19-2 9.5 9.5 0 0 1 19 2c0 8-5 15-19 25z' fill='%23F07BA8' stroke='%233D3566' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E");
+  animation: heart-pop 1.6s ease-out forwards;
+}
+
+@keyframes heart-pop {
+  0% {
+    transform: translateY(20px) scale(0.2);
+    opacity: 0;
+  }
+  25% {
+    transform: translateY(0) scale(1.15);
+    opacity: 1;
+  }
+  80% {
+    transform: translateY(-20px) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-34px) scale(0.9);
+    opacity: 0;
+  }
+}
+
+.fav-glow {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 230, 150, 0.95), rgba(255, 230, 150, 0));
+  animation: glow 1.4s ease-in-out infinite;
+}
+
+.window-fx {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 8px;
+  animation: fade-in 0.8s ease-out both;
+}
+
+.window-fx.round {
+  border-radius: 50%;
+}
+
+.window-rain {
+  background: rgba(118, 138, 190, 0.45);
+}
+
+.raindrop {
+  position: absolute;
+  top: -20%;
+  width: 3px;
+  height: 18px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.85);
+  animation: rain-fall 0.8s linear infinite;
+}
+
+@keyframes rain-fall {
+  to {
+    transform: translateY(260px);
+  }
+}
+
+.window-night {
+  /* One flat colour, so a window made of two panes (an arch) joins up without a seam. */
+  background: #352c66;
+  animation-duration: 1.4s;
+}
+
+.night-star {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff4cc;
+  box-shadow: 0 0 6px 2px rgba(255, 244, 204, 0.8);
+  animation: twinkle 1.6s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.shooting-star {
+  position: absolute;
+  left: 10%;
+  top: 20%;
+  width: 60px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0), #ffffff);
+  transform: rotate(18deg);
+  opacity: 0;
+  animation: shoot 1.2s ease-in 1.2s forwards;
+}
+
+@keyframes shoot {
+  0% {
+    opacity: 0;
+    translate: 0 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    translate: 160px 50px;
+  }
+}
+
+.room-dim,
+.room-warm {
+  position: absolute;
+  border-radius: 40px;
+  animation: fade-in 1.2s ease-out both;
+}
+
+.room-dim {
+  background: rgba(42, 37, 70, 0.18);
+}
+
+.room-warm {
+  background: rgba(255, 196, 120, 0.16);
+}
+
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.loaf-pop {
+  position: absolute;
+  background: center / contain no-repeat
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 44'%3E%3Cpath d='M6 30C4 14 18 6 30 6s26 8 24 24c0 6-4 9-10 9H16c-6 0-10-3-10-9z' fill='%23F2C894' stroke='%233D3566' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M20 16l6 8M30 14l6 8M40 16l5 7' stroke='%23DDA66B' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+  animation: heart-pop 2.4s ease-out forwards;
+}
+
+.paint-heart,
+.petal {
+  position: absolute;
+  opacity: 0;
+  animation: float-up 2.2s ease-out forwards;
+}
+
+.paint-heart {
+  clip-path: path('M12 21C4 15 1 11 1 7a5.5 5.5 0 0 1 11-1.5A5.5 5.5 0 0 1 23 7c0 4-3 8-11 14z');
+}
+
+.paint-0 {
+  background: #f07ba8;
+}
+.paint-1 {
+  background: #4ea3ea;
+}
+.paint-2 {
+  background: #ffdf85;
+}
+.paint-3 {
+  background: #9adbc0;
+}
+
+.petal {
+  border-radius: 80% 0 80% 0;
+}
+
+.petal-0 {
+  background: #f9a8c8;
+}
+.petal-1 {
+  background: #fde3ec;
+  outline: 2px solid #f9a8c8;
+}
+.petal-2 {
+  background: #fff4cc;
+  outline: 2px solid #ffdf85;
+}
+
+@keyframes float-up {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) rotate(0deg) scale(0.4);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(-10px) rotate(-10deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-120px) rotate(30deg) scale(0.8);
+  }
+}
+
+/* While the resident arrives, the buttons step back (home still works). */
+.play.is-scene .topbar .round-button:not([aria-label='Back to town']) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+/* ---------- Panels (from Peek-a-Kumo) ---------- */
+
+.sheet-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sheet-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgb(42 37 70 / 0.38);
+  animation: fade-in 0.2s ease-out;
+}
+
+.sheet {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 28px);
+  max-width: 440px;
+  max-height: 92%;
+  border-radius: 28px;
+  border: var(--line) solid var(--plum);
+  background: var(--cream);
+  outline: none;
+  animation: sheet-up 0.22s ease-out;
+}
+
+.sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 60px;
+  padding: 10px 10px 4px 20px;
+}
+
+.sheet-head h2 {
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.sheet-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  padding: 4px 16px 18px;
+}
+
+.confirm-text {
+  margin-bottom: 14px;
+}
+
+.confirm-buttons {
+  display: grid;
+  gap: 10px;
+}
+
+/* ---------- Shared bits (from Peek-a-Kumo) ---------- */
+
+
+.button-quiet {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.button-quiet:active:not(:disabled) {
+  box-shadow: none;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.switch-on {
+  background: #ffe3ee;
+}
+
+.note {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 14px;
+  background: var(--soft);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.note-warn {
+  background: #ffe9c7;
+}
+
+.problem {
+  margin-top: 8px;
+  color: var(--danger);
+  font-size: 14px;
+}
+
+.settings-section {
+  padding: 14px 0;
+  border-top: 2px dashed var(--border);
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+
+.settings-section:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.settings-section h3 {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.code-box {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: var(--line) solid var(--border);
+  background: var(--surface);
+  color: var(--plum);
+  /* 16px stops iPhones from zooming in when the box is tapped. */
+  font: 600 16px/1.3 ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  word-break: break-all;
+  resize: none;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.backup-loader {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+}
+
+.file-button {
+  position: relative;
+  cursor: pointer;
+}
+
+.file-button input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.file-button:focus-within {
+  outline: 3px solid var(--violet);
+}
+
+
+.made-by-mark {
+  width: 40px;
+  height: 29px;
+}
+
+.hint-card {
+  width: min(420px, 100%);
+  margin: 0 auto 10px;
+  padding: 14px;
+  border-radius: 24px;
+  border: var(--line) solid var(--plum);
+  background: var(--surface);
+  font-size: 15px;
+  text-align: left;
+  animation: sheet-up 0.25s ease-out;
+}
+
+.hint-card > p {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.hint-card > p .icon {
+  width: 40px;
+  height: 40px;
+}
+
+@keyframes sheet-up {
+  from {
+    translate: 0 24px;
+    opacity: 0;
+  }
+}
+
+.muted {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.small {
+  font-size: 13px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.round-spacer {
+  width: var(--button);
+  flex: none;
+}
+
+.button-go {
+  background: var(--candy);
+  color: var(--night);
+}
+
+.button-wide {
+  width: 100%;
+}
+
+.made-by {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+  color: var(--muted);
+}
+
+/* Reset: press and hold. The fill shows how long is left. */
+.hold-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.hold-fill {
+  position: absolute;
+  inset: 0;
+  background: rgba(180, 35, 90, 0.16);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+.hold-button.is-held .hold-fill {
+  transform: scaleX(1);
+  transition: transform var(--hold, 1.2s) linear;
+}
+
+.hold-label {
+  position: relative;
+}
+
+/* ---------- Town extras ---------- */
+
+.town-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(420px, 100%);
+  margin: 0 auto 8px;
+}
+
+.island-myroom .island-button {
+  animation-delay: -1.5s;
+}
+
+.island-badges .badge-face {
+  padding: 2px;
+  background: var(--petal);
+}
+
+/* ---------- My Room's drawer ---------- */
+
+.drawer {
+  position: relative;
+  z-index: 3;
+  flex: none;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px calc(10px + var(--safe-right)) calc(8px + var(--safe-bottom)) calc(10px + var(--safe-left));
+  border-top: var(--line) solid var(--plum);
+  background: rgba(255, 248, 238, 0.92);
+}
+
+.drawer-tabs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.drawer-tab {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 40px;
+  border-radius: 14px;
+  border: var(--line) solid transparent;
+}
+
+.drawer-tab .icon {
+  width: 30px;
+  height: 30px;
+}
+
+.drawer-tab.is-on {
+  border-color: var(--plum);
+  background: var(--petal);
+}
+
+.drawer-list {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  padding: 4px 2px 6px;
+  min-height: 82px;
+  border-radius: 16px;
+  transition: background 0.15s;
+}
+
+.drawer-list::-webkit-scrollbar {
+  display: none;
+}
+
+.drawer-list.drop-away {
+  background: rgba(240, 123, 168, 0.18);
+  outline: 3px dashed var(--candy);
+  outline-offset: -3px;
+}
+
+.tile {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  padding: 8px;
+  border-radius: 18px;
+  border: var(--line) solid var(--plum);
+  background: var(--surface);
+  box-shadow: 0 3px 0 var(--plum);
+  cursor: grab;
+}
+
+.tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.tile-pattern {
+  background-size: 48px auto;
+}
+
+.tile-pattern.is-on {
+  outline: 4px solid var(--candy);
+  outline-offset: 2px;
+}
+
+.tile.wiggle {
+  animation: wiggle 0.45s ease-in-out;
+}
+
+@media (orientation: landscape) and (min-aspect-ratio: 5/4) {
+  .drawer {
+    width: 200px;
+    border-top: 0;
+    border-left: var(--line) solid var(--plum);
+    padding: calc(10px + var(--safe-top)) calc(10px + var(--safe-right)) calc(10px + var(--safe-bottom)) 10px;
+  }
+
+  .drawer-list {
+    flex-wrap: wrap;
+    align-content: flex-start;
+    overflow-x: hidden;
+    overflow-y: auto;
+    flex: 1;
+  }
+}
+
+/* ---------- Photo mode ---------- */
+
+.play.is-photo .topbar,
+.play.is-photo .porch-slot,
+.play.is-photo .drawer {
+  visibility: hidden;
+}
+
+.photo-mode {
+  position: absolute;
+  inset: 0;
+  z-index: 35;
+  pointer-events: none;
+}
+
+.photo-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(16px + var(--safe-bottom));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  pointer-events: auto;
+}
+
+.photo-flash {
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+  animation: photo-flash 0.35s ease-out forwards;
+}
+
+@keyframes photo-flash {
+  from {
+    opacity: 0.85;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.photo-note {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100px + var(--safe-bottom));
+  transform: translateX(-50%);
+  padding: 8px 14px;
+  border-radius: 14px;
+  border: var(--line) solid var(--plum);
+  background: var(--cream);
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.photo-fallback {
+  position: absolute;
+  inset: 12px;
+  display: grid;
+  place-items: center;
+  pointer-events: auto;
+}
+
+.photo-fallback img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 18px;
+  border: var(--line) solid var(--plum);
+  -webkit-touch-callout: default;
+  -webkit-user-select: auto;
+  user-select: auto;
+}
+
+/* ---------- New for My Room ---------- */
+
+.unlock-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 18px;
+  background: var(--soft);
+}
+
+.unlock-home {
+  width: 30px;
+  height: 30px;
+}
+
+.unlock-thing {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  animation: pop 0.4s cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+
+.unlock-thing:nth-child(3) {
+  animation-delay: 0.08s;
+}
+.unlock-thing:nth-child(4) {
+  animation-delay: 0.16s;
+}
+.unlock-thing:nth-child(5) {
+  animation-delay: 0.24s;
+}
+.unlock-thing:nth-child(6) {
+  animation-delay: 0.32s;
+}

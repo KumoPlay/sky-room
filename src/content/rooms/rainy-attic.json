@@ -1,0 +1,256 @@
+{
+  "format": 1,
+  "id": "rainy-attic",
+  "order": 1,
+  "name": "Rainy-Day Attic",
+  "shell": "attic",
+  "wallpaper": "raindrops",
+  "floor": "honey-boards",
+  "resident": {
+    "id": "mimi",
+    "name": "Mimi"
+  },
+  "furniture": [
+    {
+      "id": "shelf",
+      "piece": "low-shelf",
+      "x": 330,
+      "y": 1036
+    },
+    {
+      "id": "rail",
+      "piece": "peg-rail",
+      "x": 330,
+      "y": 640
+    },
+    {
+      "id": "bed",
+      "piece": "small-bed",
+      "x": 760,
+      "y": 1042
+    },
+    {
+      "id": "chest",
+      "piece": "toy-chest",
+      "x": 528,
+      "y": 1062
+    }
+  ],
+  "items": [
+    {
+      "id": "puddle-rug",
+      "art": "items/rainy-attic/puddle-rug",
+      "mount": "lie",
+      "material": "fabric",
+      "ok": [
+        "floor"
+      ]
+    },
+    {
+      "id": "cloud-pillow",
+      "art": "items/rainy-attic/cloud-pillow",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "bed"
+      ]
+    },
+    {
+      "id": "frog-plush",
+      "art": "items/rainy-attic/frog-plush",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "bed",
+        "shelf",
+        "chest",
+        "floor"
+      ]
+    },
+    {
+      "id": "picture-books",
+      "art": "items/rainy-attic/picture-books",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "shelf",
+        "bed",
+        "chest"
+      ]
+    },
+    {
+      "id": "night-light",
+      "art": "items/rainy-attic/night-light",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "shelf",
+        "sill"
+      ]
+    },
+    {
+      "id": "snail-terrarium",
+      "art": "items/rainy-attic/snail-terrarium",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "shelf",
+        "sill"
+      ]
+    },
+    {
+      "id": "paper-boats",
+      "art": "items/rainy-attic/paper-boats",
+      "mount": "stand",
+      "material": "paper",
+      "ok": [
+        "shelf",
+        "sill",
+        "chest"
+      ]
+    },
+    {
+      "id": "pebble-jar",
+      "art": "items/rainy-attic/pebble-jar",
+      "mount": "stand",
+      "material": "glass",
+      "ok": [
+        "shelf",
+        "sill",
+        "chest"
+      ]
+    },
+    {
+      "id": "raincoat",
+      "art": "items/rainy-attic/raincoat",
+      "mount": "hang",
+      "material": "fabric",
+      "ok": [
+        "rail",
+        "wall"
+      ]
+    },
+    {
+      "id": "rain-boots",
+      "art": "items/rainy-attic/rain-boots",
+      "mount": "stand",
+      "material": "fabric",
+      "ok": [
+        "floor",
+        "chest"
+      ]
+    },
+    {
+      "id": "umbrella",
+      "art": "items/rainy-attic/umbrella",
+      "mount": [
+        "stand",
+        "hang"
+      ],
+      "material": "fabric",
+      "ok": [
+        "rail",
+        "floor",
+        "wall"
+      ]
+    },
+    {
+      "id": "rainbow-drawing",
+      "art": "items/rainy-attic/rainbow-drawing",
+      "mount": "hang",
+      "material": "paper",
+      "ok": [
+        "wall",
+        "rail"
+      ]
+    },
+    {
+      "id": "crayon-tin",
+      "art": "items/rainy-attic/crayon-tin",
+      "mount": "stand",
+      "material": "metal",
+      "ok": [
+        "shelf",
+        "chest",
+        "sill"
+      ]
+    },
+    {
+      "id": "wind-chime",
+      "art": "items/rainy-attic/wind-chime",
+      "mount": "hang",
+      "material": "metal",
+      "ok": [
+        "wall",
+        "rail"
+      ]
+    },
+    {
+      "id": "rain-stick",
+      "art": "items/rainy-attic/rain-stick",
+      "mount": "stand",
+      "material": "wood",
+      "ok": [
+        "shelf",
+        "chest",
+        "floor"
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "id": "bedroom",
+      "look": "wide",
+      "sticker": "bed",
+      "items": [
+        "puddle-rug",
+        "cloud-pillow",
+        "frog-plush",
+        "picture-books",
+        "night-light",
+        "snail-terrarium",
+        "paper-boats",
+        "pebble-jar"
+      ]
+    },
+    {
+      "id": "rainy-day",
+      "look": "tall",
+      "sticker": "umbrella",
+      "kumo": true,
+      "items": [
+        "raincoat",
+        "rain-boots",
+        "umbrella",
+        "rainbow-drawing",
+        "crayon-tin",
+        "wind-chime",
+        "rain-stick"
+      ]
+    }
+  ],
+  "unlocks": {
+    "items": [
+      "frog-plush",
+      "umbrella",
+      "night-light",
+      "puddle-rug"
+    ],
+    "furniture": [
+      "toy-chest"
+    ],
+    "wallpapers": [
+      "raindrops"
+    ],
+    "floors": []
+  },
+  "arrival": {
+    "beat": "rain",
+    "pose": "sit",
+    "spot": [
+      700,
+      940
+    ],
+    "favorite": "frog-plush"
+  }
+}

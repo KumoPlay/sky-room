@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "floating-shelf",
+  "art": "furniture/floating-shelf",
+  "mount": "wall",
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -74,
+      "x2": 74,
+      "y": -22
+    }
+  ]
+}

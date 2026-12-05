@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "id": "dresser",
+  "art": "furniture/dresser",
+  "mount": "floor",
+  "depth": 40,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -58,
+      "x2": 58,
+      "y": -152
+    },
+    {
+      "id": "inside",
+      "kind": "line",
+      "x1": -44,
+      "x2": 44,
+      "y": -94,
+      "headroom": 58,
+      "in": "drawer"
+    }
+  ],
+  "containers": [
+    {
+      "id": "drawer",
+      "openArt": "furniture/dresser-open",
+      "frontArt": "furniture/dresser-front",
+      "hit": [
+        -60,
+        -134,
+        120,
+        62
+      ]
+    }
+  ]
+}

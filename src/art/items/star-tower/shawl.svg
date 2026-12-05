@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 112">
+<g stroke="#9F88E6" stroke-width="2.6" stroke-linecap="round"><path d="M42 98l-3 7"/><path d="M35 88l-3 7"/><path d="M28 79l-3 7"/><path d="M21 70l-3 7"/><path d="M14 60l-3 7"/><path d="M7 50l-3 7"/><path d="M54 98l3 7"/><path d="M61 88l3 7"/><path d="M68 79l3 7"/><path d="M75 70l3 7"/><path d="M82 60l3 7"/><path d="M89 50l3 7"/></g>
+<path d="M48 12C30 12 8 22 8 36C8 54 30 82 48 102C66 82 88 54 88 36C88 22 66 12 48 12Z" fill="#C8B8F0" stroke="#3D3566" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 32Q48 48 84 32" fill="none" stroke="#3D3566" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22 50Q48 62 74 50M30 64Q48 74 66 64M38 78Q48 85 58 78" fill="none" stroke="#EEE6FD" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M30.0 22.0L31.1 24.4L33.8 24.8L31.8 26.6L32.4 29.2L30.0 27.9L27.6 29.2L28.2 26.6L26.2 24.8L28.9 24.4ZM66.0 22.0L67.1 24.4L69.8 24.8L67.8 26.6L68.4 29.2L66.0 27.9L63.6 29.2L64.2 26.6L62.2 24.8L64.9 24.4ZM48.0 26.5L49.0 28.6L51.3 28.9L49.6 30.5L50.1 32.8L48.0 31.7L45.9 32.8L46.4 30.5L44.7 28.9L47.0 28.6Z" fill="#FFF4CC"/>
+<path d="M48 102v5" stroke="#3D3566" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="48" cy="108" r="3.5" fill="#9F88E6" stroke="#3D3566" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 14Q48 6 56 14Q52 19 48 19Q44 19 40 14Z" fill="#9F88E6" stroke="#3D3566" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M43 9a5 5 0 1 1 10 0" fill="none" stroke="#3D3566" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

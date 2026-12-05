@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "sideboard",
+  "art": "furniture/sideboard",
+  "mount": "floor",
+  "depth": 45,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -80,
+      "x2": 80,
+      "y": -154
+    },
+    {
+      "id": "left-inside",
+      "kind": "line",
+      "x1": -70,
+      "x2": -2,
+      "y": -86,
+      "in": "left-drawer"
+    },
+    {
+      "id": "right-inside",
+      "kind": "line",
+      "x1": 2,
+      "x2": 70,
+      "y": -86,
+      "in": "right-drawer"
+    }
+  ],
+  "containers": [
+    {
+      "id": "left-drawer",
+      "openArt": "furniture/sideboard",
+      "frontArt": "furniture/sideboard-left-open",
+      "hit": [
+        -80,
+        -136,
+        78,
+        48
+      ]
+    },
+    {
+      "id": "right-drawer",
+      "openArt": "furniture/sideboard",
+      "frontArt": "furniture/sideboard-right-open",
+      "hit": [
+        2,
+        -136,
+        78,
+        48
+      ]
+    }
+  ]
+}

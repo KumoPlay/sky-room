@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "hook-rail",
+  "art": "furniture/hook-rail",
+  "mount": "wall",
+  "surfaces": [
+    {
+      "id": "hooks",
+      "kind": "hooks",
+      "points": [
+        [
+          -59,
+          -6
+        ],
+        [
+          -15,
+          -6
+        ],
+        [
+          29,
+          -6
+        ],
+        [
+          73,
+          -6
+        ]
+      ]
+    }
+  ]
+}

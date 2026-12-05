@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "id": "tall-bookshelf",
+  "art": "furniture/tall-bookshelf",
+  "mount": "floor",
+  "depth": 36,
+  "surfaces": [
+    {
+      "id": "top",
+      "kind": "line",
+      "x1": -62,
+      "x2": 62,
+      "y": -380
+    },
+    {
+      "id": "high",
+      "kind": "line",
+      "x1": -52,
+      "x2": 52,
+      "y": -288,
+      "headroom": 80
+    },
+    {
+      "id": "middle",
+      "kind": "line",
+      "x1": -52,
+      "x2": 52,
+      "y": -196,
+      "slots": [
+        -28,
+        28
+      ],
+      "headroom": 80
+    },
+    {
+      "id": "low",
+      "kind": "line",
+      "x1": -52,
+      "x2": 52,
+      "y": -104,
+      "headroom": 80
+    }
+  ]
+}
